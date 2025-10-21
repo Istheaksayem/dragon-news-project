@@ -2,31 +2,52 @@ import { createBrowserRouter } from "react-router";
 import HomeLayout from "../Layouts/HomeLayout";
 import Home from "../pages/Home";
 import CategoriesNews from "../pages/CategoriesNews";
+import Login from "../pages/Login";
+import Register from "../pages/Register";
+import AuthLayout from "../Layouts/AuthLayout";
+import NewsDetails from "../pages/NewsDetails";
+import PrivateRoute from "../Provider/PrivateRoute";
+import Loading from "../pages/Loading";
 
 const router = createBrowserRouter([
     {
         path: "/",
         element: <HomeLayout></HomeLayout>,
-        children:[
+        children: [
             {
-                path:"",
-                element:<Home></Home>
+                path: "",
+                element: <Home></Home>
             },
             {
-                path:"/categories/:id",
-                element:<CategoriesNews></CategoriesNews>,
-                loader:()=>fetch("/news.json")
-                
+                path: "/categories/:id",
+                element: <CategoriesNews></CategoriesNews>,
+                loader: () => fetch("/news.json"),
+                hydrateFallbackElement: <Loading></Loading>
+
             }
         ]
     },
     {
         path: "/auth",
-        element: <h2>Authentication layout</h2>
+        element: <AuthLayout></AuthLayout>,
+        children: [
+            {
+                path: "/auth/login",
+                element: <Login></Login>
+            },
+            {
+                path: "/auth/register",
+                element: <Register></Register>
+            },
+        ]
     },
     {
-        path: "/news",
-        element: <h2>News layout</h2>
+        path: "/news-details/:id",
+        element: <PrivateRoute>
+            <NewsDetails></NewsDetails>
+        </PrivateRoute>,
+        loader: () => fetch("/news.json"),
+        hydrateFallbackElement: <Loading></Loading>
     },
     {
         path: "/*",
