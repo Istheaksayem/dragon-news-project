@@ -1,16 +1,49 @@
-# React + Vite
+Dragon News – React News Portal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fully responsive and dynamic news portal built using **React**, **React Router**, **Firebase Authentication**, **Tailwind CSS**, and **Vite**.  
+This project includes category-based news filtering, detailed news pages, private routes, and clean UI components.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🔗 Live Demo
+👉 **Live Link:**spontaneous-douhua-1b3244.netlify.app
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+## 🚀 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 🔥 Category-wise news filtering  
+- 📄 Dynamic News Details page  
+- 🔐 Firebase authentication (Email/Password )  
+- 🛡 Private routes for protected pages  
+- 📱 Fully responsive (Mobile, Tablet & Desktop)  
+- ⚡ Super fast development with Vite  
+- 🧩 Clean and reusable components  
+
+---
+
+## 🛠 Tech Stack
+
+- **React.js**  
+- **React Router Dom**  
+- **Tailwind CSS**  
+- **Firebase Authentication**  
+- **Vite**  
+- **DaisyUI** (if used)  
+- **React Icons**
+
+---
+
+## 📦 Dependencies
+
+ "@tailwindcss/vite": "^4.1.14",
+    "date-fns": "^4.1.0",
+    "firebase": "^12.4.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-fast-marquee": "^1.6.5",
+    "react-icons": "^5.5.0",
+    "react-router": "^7.9.4",
+    "react-toastify": "^11.0.5",
+    "tailwindcss": "^4.1.14"
